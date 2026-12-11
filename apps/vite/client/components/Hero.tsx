@@ -38,14 +38,14 @@ export function Hero() {
       </div>
 
       <div className="col-span-8 row-start-2 self-end" data-oid="bf263b7137">
-        <h1 className="text-[length:min(15vw,27vh)] font-medium leading-[0.84] tracking-[-0.06em] text-foreground" data-oid="489f87213d">
+        <h1 className="font-display text-[length:min(15vw,27vh)] font-normal leading-[0.84] tracking-[-0.035em] text-foreground" data-oid="489f87213d">
           <span className="nd-rise -ml-[0.04em] block" style={{ animationDelay: "0.35s" }} data-oid="fd94bf477f">Nitesh</span>
           <span className="nd-rise block pl-[37.5%]" style={{ animationDelay: "0.5s" }} data-oid="62c338865b">Dodeja<span className="text-accent" data-oid="938d222de7">.</span></span>
         </h1>
       </div>
 
       <div className="nd-rise col-span-4 col-start-4 row-start-3" style={{ animationDelay: "0.7s" }} data-oid="202c701ddd">
-        <p className="text-[length:min(3.9vw,6.4vh)] font-medium leading-[0.95] tracking-[-0.045em] text-foreground" data-oid="863c2a4137">I design agents<br data-oid="bcaefce3b1" />that build software.</p>
+        <p className="font-display text-[length:min(3.9vw,6.4vh)] font-normal leading-[0.95] tracking-[-0.035em] text-foreground" data-oid="863c2a4137">I design agents<br data-oid="bcaefce3b1" />that build software.</p>
       </div>
 
       <div className="nd-rise col-span-3 row-start-4 self-end" style={{ animationDelay: "0.85s" }} data-oid="fd646cc4d1">
@@ -56,7 +56,7 @@ export function Hero() {
       <div className="nd-rise col-span-1 col-start-8 row-span-3 row-start-2 flex items-end justify-end" style={{ animationDelay: "1s" }} data-oid="9ef3538480">
         <a href="#about" aria-label="Scroll to about" className="group relative block aspect-[461/667] w-full max-w-[200px] overflow-hidden bg-muted" data-oid="f97fa5034c">
           <img src={repoImg("avatar-e.jpg")} width={461} height={667} alt="Avatar of Nitesh Dodeja" className="h-full w-full object-cover grayscale transition-[filter,transform] duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105 group-hover:grayscale-0" onError={(event) => { event.currentTarget.hidden = true }} data-oid="d470f48985" />
-          <span className="absolute bottom-ds-sm left-ds-sm rounded-full bg-background px-ds-sm py-ds-xs font-mono text-mono text-foreground" data-oid="af0198822c">↓ About</span>
+          <span className="absolute bottom-ds-sm left-ds-sm rounded-button bg-background px-ds-sm py-ds-xs font-mono text-mono text-foreground" data-oid="af0198822c">↓ About</span>
         </a>
       </div>
     </section>

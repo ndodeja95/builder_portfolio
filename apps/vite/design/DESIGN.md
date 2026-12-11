@@ -84,6 +84,11 @@ description: "Strict monochrome portfolio: pure ink on white paper, oversized
   outlined pill controls that invert on hover, and one restrained vermilion
   signal accent."
 font:
+  abigail-regular:
+    cssFamilyName: abigail
+    fallback: sans-serif
+    source: adobe
+    sourceFamilyId: nmpn
   aktiv-grotesk:
     cssFamilyName: aktiv-grotesk
     fallback: sans-serif
@@ -126,7 +131,7 @@ type:
       letterSpacing: 0.01em
       lineHeight: "1.25"
     display:
-      fontKey: aktiv-grotesk
+      fontKey: abigail-regular
       fontSize: 4.25rem
       fontStyle: normal
       letterSpacing: -0.035em
@@ -152,7 +157,7 @@ type:
   weights:
     body: 400
     caption: 500
-    display: 500
+    display: 400
     heading: 500
     label: 500
     mono: 400

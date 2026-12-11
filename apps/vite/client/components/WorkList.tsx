@@ -29,7 +29,7 @@ export function WorkList() {
     <section id="work" className="relative pt-ds-3xl" data-oid="bb3afa6a24" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <div className="grid grid-cols-8 items-end gap-x-ds-md px-ds-lg pb-ds-lg" data-oid="68dc5318e3">
         <p className="col-span-1 font-mono text-mono text-muted-foreground" data-oid="5bccee6d37">(02)</p>
-        <h2 className="col-span-4 col-start-2 text-[length:min(9vw,10rem)] font-medium leading-[0.86] tracking-[-0.055em] text-foreground" data-oid="9799c60263">Work</h2>
+        <h2 className="col-span-4 col-start-2 font-display text-[length:min(9vw,10rem)] font-normal leading-[0.86] tracking-[-0.035em] text-foreground" data-oid="9799c60263">Work</h2>
         <p className="col-span-2 col-start-7 text-right font-mono text-mono text-muted-foreground" data-oid="0591f632cb">12 projects · 2018–2026</p>
       </div>
 
@@ -53,7 +53,7 @@ export function WorkList() {
               className="group/row grid w-full cursor-none grid-cols-8 items-baseline gap-x-ds-md py-ds-lg text-left text-foreground transition-colors duration-300 group-hover/list:text-muted-foreground hover:text-foreground" data-oid="14080e3c39" data-oid-shared="true" data-oid-instance-targetable="true"
             >
               <span className="col-span-1 font-mono text-mono" data-oid="7efcec5c6c" data-oid-shared="true" data-oid-instance-targetable="true">{String(index + 1).padStart(2, "0")}</span>
-              <span className="col-span-4 text-[length:min(3.6vw,4rem)] font-medium leading-none tracking-[-0.045em] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/row:translate-x-ds-sm" data-oid="5e1495e342" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="expression:94bee462b70d|expression:e3cb34b3ed97">
+              <span className="col-span-4 font-display text-[length:min(3.6vw,4rem)] font-normal leading-none tracking-[-0.035em] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/row:translate-x-ds-sm" data-oid="5e1495e342" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="expression:94bee462b70d|expression:e3cb34b3ed97">
                 {w.title}
                 {w.co ? <sup className="ml-ds-sm align-super font-mono text-mono tracking-normal text-muted-foreground" data-oid="adca0c5b8f" data-oid-shared="true">{w.co}</sup> : null}
               </span>
@@ -68,9 +68,9 @@ export function WorkList() {
             </button>
             <div className="grid grid-rows-[0fr] transition-[grid-template-rows] duration-500 ease-[cubic-bezier(0.76,0,0.24,1)] data-[open=true]:grid-rows-[1fr]" data-open={open === index} data-oid="fe571ecc12" data-oid-shared="true" data-oid-instance-targetable="true">
               <div className="overflow-hidden" data-oid="e627b15927" data-oid-shared="true" data-oid-instance-targetable="true">
-                <div className="grid grid-cols-8 gap-x-ds-md pb-ds-lg" data-oid="1969ecc9c4" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="element:div|expression:5b1430572898">
+                <div className="grid grid-cols-8 gap-x-ds-md pb-ds-lg" data-oid="1969ecc9c4" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="element:div|expression:5f8ee633f578">
                   <div className="col-span-3 col-start-2 flex flex-col justify-between gap-ds-lg" data-oid="b0876a87b1" data-oid-shared="true" data-oid-instance-targetable="true">
-                    <p className="max-w-[44rem] text-body leading-[1.55] text-foreground" data-oid="4ab772727a" data-oid-shared="true" data-oid-instance-targetable="true">{w.blurb}</p>
+                    <p className="max-w-[44rem] font-body text-body font-normal leading-[1.55] text-foreground" data-oid="4ab772727a" data-oid-shared="true" data-oid-instance-targetable="true">{w.blurb}</p>
                     <p className="font-mono text-mono text-muted-foreground" data-oid="145cf1200c" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="expression:c3919224dc3a|text|expression:ce79bef832bd">{w.co ?? "Adobe"} · {w.year}</p>
                   </div>
                   {w.image ? (
