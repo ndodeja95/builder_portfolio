@@ -1,88 +1,162 @@
 ---
-version: 1
-description: "A crisp blue foundation with restrained violet and sky accents."
-font:
-  inter: { source: google, sourceFamilyId: Inter, cssFamilyName: Inter, fallback: sans-serif }
-  source-serif-4: { source: google, sourceFamilyId: "Source Serif 4", cssFamilyName: "Source Serif 4", fallback: serif }
-  jetbrains-mono: { source: google, sourceFamilyId: "JetBrains Mono", cssFamilyName: "JetBrains Mono", fallback: monospace }
-spacing:
-  xs: "0.25rem"
-  sm: "0.5rem"
-  md: "1rem"
-  lg: "1.5rem"
-  xl: "2rem"
-  2xl: "3rem"
-  3xl: "4rem"
-radii:
-  none: "0px"
-  sm: "0.25rem"
-  md: "0.375rem"
-  lg: "0.5rem"
-  xl: "0.75rem"
-  full: "9999px"
-type:
-  scale:
-    display: { fontSize: "3rem", lineHeight: "1.1", letterSpacing: "-0.03em", fontKey: inter, fontStyle: normal }
-    heading: { fontSize: "1.5rem", lineHeight: "1.25", letterSpacing: "-0.015em", fontKey: inter, fontStyle: normal }
-    body: { fontSize: "1rem", lineHeight: "1.6", letterSpacing: "normal", fontKey: inter, fontStyle: normal }
-    label: { fontSize: "0.875rem", lineHeight: "1.4", letterSpacing: "0.01em", fontKey: source-serif-4, fontStyle: normal }
-    caption: { fontSize: "0.75rem", lineHeight: "1.4", letterSpacing: "0.02em", fontKey: jetbrains-mono, fontStyle: normal }
-  weights: { display: 700, heading: 600, body: 400, label: 500, caption: 400 }
 colors:
   primitives:
     expressive:
-      primary: { "100": "#DBEAFE", "300": "#93C5FD", "500": "#3B82F6", "700": "#1D4ED8", "900": "#1E3A8A" }
-      secondary: { "100": "#EDE9FE", "300": "#C4B5FD", "500": "#8B5CF6", "700": "#6D28D9", "900": "#4C1D95" }
-      tertiary: { "100": "#E0F2FE", "300": "#7DD3FC", "500": "#0EA5E9", "700": "#0369A1", "900": "#0C4A6E" }
-    status:
-      danger: { "100": "#FEE2E2", "300": "#FCA5A5", "500": "#EF4444", "700": "#B91C1C", "900": "#7F1D1D" }
-      success: { "100": "#DCFCE7", "300": "#86EFAC", "500": "#22C55E", "700": "#15803D", "900": "#14532D" }
-      warning: { "100": "#FEF3C7", "300": "#FCD34D", "500": "#F59E0B", "700": "#B45309", "900": "#78350F" }
-      info: { "100": "#DBEAFE", "300": "#93C5FD", "500": "#3B82F6", "700": "#1D4ED8", "900": "#1E3A8A" }
+      primary:
+        "100": 0 0% 94.9%
+        "300": 0 0% 74.1%
+        "500": 0 0% 10.2%
+        "700": 0 0% 5.1%
+        "900": 0 0% 0%
+      secondary:
+        "100": 0 0% 96.1%
+        "300": 0 0% 89.8%
+        "500": 0 0% 60.4%
+        "700": 0 0% 42%
+        "900": 0 0% 23.9%
+      tertiary:
+        "100": 14.5 100% 94.3%
+        "300": 13.9 100% 78%
+        "500": 12.2 100% 55.5%
+        "700": 11.9 87.7% 41.6%
+        "900": 12 89.1% 25.3%
     neutral:
-      gray: { "100": "#FFFFFF", "300": "#E5E7EB", "500": "#9CA3AF", "700": "#4B5563", "900": "#111827" }
+      neutral:
+        "100": 0 0% 100%
+        "300": 0 0% 89.8%
+        "500": 0 0% 42%
+        "700": 0 0% 16.5%
+        "900": 0 0% 0%
+    status:
+      danger:
+        "100": 4.4 87.1% 93.9%
+        "300": 4.7 81.7% 78.6%
+        "500": 4.2 78.2% 53.1%
+        "700": 3.9 74.6% 40.2%
+        "900": 3.8 76% 24.5%
+      success:
+        "100": 136.7 42.9% 91.8%
+        "300": 137.8 42.1% 70.2%
+        "500": 140.9 54.9% 40%
+        "700": 144 58.6% 28.4%
+        "900": 144.2 60.5% 16.9%
+      warning:
+        "100": 40.5 90.2% 92%
+        "300": 41.1 87.3% 72.2%
+        "500": 39.3 82.4% 51%
+        "700": 38.4 88.8% 34.9%
+        "900": 38.2 88% 19.6%
   semantic:
-    background: "{color.neutral.gray.100}"
-    foreground: "{color.neutral.gray.900}"
-    card: "{color.neutral.gray.100}"
-    card-foreground: "{color.neutral.gray.900}"
-    popover: "{color.neutral.gray.100}"
-    popover-foreground: "{color.neutral.gray.900}"
-    primary: "{color.expressive.primary.500}"
-    primary-foreground: "{color.neutral.gray.100}"
+    accent: "{color.expressive.tertiary.500}"
+    accent-foreground: "{color.neutral.neutral.900}"
+    background: "{color.neutral.neutral.100}"
+    border: "{color.neutral.neutral.900}"
+    card: "{color.neutral.neutral.100}"
+    card-foreground: "{color.neutral.neutral.900}"
+    destructive: "{color.status.danger.700}"
+    destructive-foreground: "{color.neutral.neutral.100}"
+    foreground: "{color.neutral.neutral.900}"
+    input: "{color.neutral.neutral.900}"
+    muted: "{color.expressive.secondary.100}"
+    muted-foreground: "{color.neutral.neutral.500}"
+    popover: "{color.neutral.neutral.900}"
+    popover-foreground: "{color.neutral.neutral.100}"
+    primary: "{color.expressive.primary.900}"
+    primary-foreground: "{color.neutral.neutral.100}"
+    ring: "{color.neutral.neutral.900}"
     secondary: "{color.expressive.secondary.100}"
-    secondary-foreground: "{color.neutral.gray.900}"
-    muted: "{color.neutral.gray.300}"
-    muted-foreground: "{color.neutral.gray.700}"
-    accent: "{color.expressive.tertiary.100}"
-    accent-foreground: "{color.expressive.tertiary.900}"
-    destructive: "{color.status.danger.500}"
-    destructive-foreground: "{color.neutral.gray.100}"
-    border: "{color.neutral.gray.300}"
-    input: "{color.neutral.gray.300}"
-    ring: "{color.expressive.primary.500}"
-    success: "{color.status.success.500}"
-    success-foreground: "{color.neutral.gray.100}"
+    secondary-foreground: "{color.neutral.neutral.900}"
+    success: "{color.status.success.700}"
+    success-foreground: "{color.neutral.neutral.100}"
     warning: "{color.status.warning.500}"
-    warning-foreground: "{color.neutral.gray.900}"
-    info: "{color.status.info.500}"
-    info-foreground: "{color.neutral.gray.100}"
-    chart-1: "{color.expressive.primary.500}"
-    chart-2: "{color.expressive.secondary.500}"
-    chart-3: "{color.expressive.tertiary.500}"
-    chart-4: "{color.status.success.500}"
-    chart-5: "{color.status.warning.500}"
+    warning-foreground: "{color.neutral.neutral.900}"
+components:
+  button:
+    secondary:
+      outlineColor: foreground
+      outlineWidth: 1px
+      style: outline
+    shadow: none
+  menu:
+    shadow: none
+description: "Strict monochrome portfolio: pure ink on white paper, oversized
+  tightly-tracked medium-weight grotesk, hairline ink rules on an 8-column grid,
+  outlined pill controls that invert on hover, and one restrained vermilion
+  signal accent."
+font:
+  aktiv-grotesk:
+    cssFamilyName: aktiv-grotesk
+    fallback: sans-serif
+    source: adobe
+    sourceFamilyId: tscy
+  ibm-plex-mono:
+    cssFamilyName: ibm-plex-mono
+    fallback: monospace
+    source: adobe
+    sourceFamilyId: dblv
+id: 8df06d40-86e7-45c6-8380-543f7c736de7
+radii:
+  button: 9999px
+  full: 9999px
+  lg: 0.25rem
+  md: 0.25rem
+  none: 0px
+  sm: 0.125rem
+  xl: 0.5rem
+spacing:
+  2xl: 7.5rem
+  3xl: 10rem
+  lg: 2rem
+  md: 1rem
+  sm: 0.5rem
+  xl: 4rem
+  xs: 0.25rem
+type:
+  scale:
+    body:
+      fontKey: aktiv-grotesk
+      fontSize: 1.0625rem
+      fontStyle: normal
+      letterSpacing: normal
+      lineHeight: "1.55"
+    caption:
+      fontKey: aktiv-grotesk
+      fontSize: 0.875rem
+      fontStyle: normal
+      letterSpacing: 0.01em
+      lineHeight: "1.25"
+    display:
+      fontKey: aktiv-grotesk
+      fontSize: 4.25rem
+      fontStyle: normal
+      letterSpacing: -0.035em
+      lineHeight: "1"
+    heading:
+      fontKey: aktiv-grotesk
+      fontSize: 1.75rem
+      fontStyle: normal
+      letterSpacing: -0.015em
+      lineHeight: "1.16"
+    label:
+      fontKey: aktiv-grotesk
+      fontSize: 0.875rem
+      fontStyle: normal
+      letterSpacing: 0.01em
+      lineHeight: "1.25"
+    mono:
+      fontKey: ibm-plex-mono
+      fontSize: 0.875rem
+      fontStyle: normal
+      letterSpacing: normal
+      lineHeight: "1.5"
+  weights:
+    body: 400
+    caption: 500
+    display: 500
+    heading: 500
+    label: 500
+    mono: 400
+version: 1
 ---
 
-## Overview
-
-This is the normative design system for this app. Semantic aliases resolve
-into the named primitive ramps above, then compile into
-`apps/vite/client/global.css`. Named spacing and radius scales are emitted
-alongside typography and color variables. `global.css` is generated; it is
-regenerated when the design system is applied.
-
-## Guardrail
-
-Components consume semantic utilities such as `bg-background`, `text-foreground`,
-`bg-primary`, and `rounded-lg`. Never hardcode palette values in components.
+Strict monochrome portfolio: pure ink on white paper, oversized tightly-tracked medium-weight grotesk, hairline ink rules on an 8-column grid, outlined pill controls that invert on hover, and one restrained vermilion signal accent.
