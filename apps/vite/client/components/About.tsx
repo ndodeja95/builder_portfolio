@@ -1,3 +1,5 @@
+import { repoImg } from "../lib/repoAssets"
+
 export function About() {
   return (
     <section id="about" className="grid grid-cols-8 gap-x-ds-md px-ds-lg pt-ds-3xl" data-oid="d6b1e4740b" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
@@ -11,6 +13,7 @@ export function About() {
           </div>
           <p className="absolute bottom-ds-md left-ds-md text-[length:min(16vw,18rem)] font-medium leading-[0.8] tracking-[-0.07em] text-background" data-oid="739d77d280">ND</p>
           <span className="absolute bottom-ds-lg right-ds-md h-ds-lg w-ds-lg rounded-full bg-accent" aria-hidden="true" data-oid="0747d5beff" />
+          <img src={repoImg("portrait.jpg")} width={820} height={1024} alt="Portrait of Nitesh Dodeja" loading="lazy" className="absolute inset-0 h-full w-full object-cover" onError={(event) => { event.currentTarget.hidden = true }} data-oid="96e6bce3db" />
         </div>
       </div>
 

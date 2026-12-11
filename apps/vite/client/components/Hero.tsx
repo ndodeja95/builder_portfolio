@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react"
+import { repoImg } from "../lib/repoAssets"
 
 const rise = `
 @keyframes nd-rise { from { opacity: 0; transform: translateY(0.35em); filter: blur(12px); } to { opacity: 1; transform: none; filter: none; } }
@@ -53,8 +54,9 @@ export function Hero() {
       </div>
 
       <div className="nd-rise col-span-1 col-start-8 row-span-3 row-start-2 flex items-end justify-end" style={{ animationDelay: "1s" }} data-oid="9ef3538480">
-        <a href="#about" aria-label="Scroll to about" className="group flex aspect-square w-full max-w-[150px] items-center justify-center rounded-full border border-border transition-colors duration-300 hover:bg-foreground" data-oid="2075b27b50">
-          <span className="font-mono text-mono text-foreground transition-colors duration-300 group-hover:text-background" data-oid="9cb5c979b7">↓ Scroll</span>
+        <a href="#about" aria-label="Scroll to about" className="group relative block aspect-[461/667] w-full max-w-[200px] overflow-hidden bg-muted" data-oid="f97fa5034c">
+          <img src={repoImg("avatar-e.jpg")} width={461} height={667} alt="Avatar of Nitesh Dodeja" className="h-full w-full object-cover grayscale transition-[filter,transform] duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105 group-hover:grayscale-0" onError={(event) => { event.currentTarget.hidden = true }} data-oid="d470f48985" />
+          <span className="absolute bottom-ds-sm left-ds-sm rounded-full bg-background px-ds-sm py-ds-xs font-mono text-mono text-foreground" data-oid="af0198822c">↓ About</span>
         </a>
       </div>
     </section>

@@ -1,21 +1,22 @@
 import { useRef, useState } from "react"
 import { ArrowUpRight, Plus } from "lucide-react"
+import { repoImg } from "../lib/repoAssets"
 
-type Work = { title: string; co?: string; what: string; role: string; year: string; blurb: string; className?: string }
+type Work = { title: string; co?: string; what: string; role: string; year: string; blurb: string; className?: string; image?: { file: string; w: number; h: number; alt: string } }
 
 const works: Work[] = [
-  { title: "Firefly Builder", what: "Prompt → working app", role: "Chief Architect", year: "2026", blurb: "An AI website and app builder in Adobe Firefly that turns prompts, references and brand guidelines into interactive, on-brand prototypes on a canvas — and exports them as code." },
-  { title: "Illustrator MCP Server", what: "AI agents working inside Illustrator", role: "Agentic AI Architect", year: "2026", blurb: "A built-in MCP server that lets AI agents like Cursor, Claude Code and Codex work directly in Illustrator, with 40 tools from artboards and layers to export." },
-  { title: "Express AI Assistant", what: "Edit photos by describing them", role: "Senior ML Engineer", year: "2025", blurb: "A conversational assistant in Adobe Express that creates and edits designs from plain language, with deep image-editing abilities." },
-  { title: "Generative Shape Fill", what: "Rough shape → detailed vector fill", role: "ML Engineer", year: "2025", blurb: "Draw a rough shape and Illustrator fills it with detailed vector art that follows its outline." },
-  { title: "Project Remix A Lot", what: "Sketch → layout, any size", role: "ML Engineer · Inventor", year: "2024", blurb: "An Adobe MAX 2024 Sneak: generative AI in Illustrator that turns a rough sketch into an editable layout and remixes it to any size." },
+  { title: "Firefly Builder", what: "Prompt → working app", role: "Chief Architect", year: "2026", blurb: "An AI website and app builder in Adobe Firefly that turns prompts, references and brand guidelines into interactive, on-brand prototypes on a canvas — and exports them as code.", image: { file: "firefly-builder-max.jpg", w: 1200, h: 640, alt: "Firefly Builder on the Adobe MAX 2026 stage" } },
+  { title: "Illustrator MCP Server", what: "AI agents working inside Illustrator", role: "Agentic AI Architect", year: "2026", blurb: "A built-in MCP server that lets AI agents like Cursor, Claude Code and Codex work directly in Illustrator, with 40 tools from artboards and layers to export.", image: { file: "mcp-keynote.jpg", w: 888, h: 500, alt: "Illustrator MCP Server shown at an Adobe keynote" } },
+  { title: "Express AI Assistant", what: "Edit photos by describing them", role: "Senior ML Engineer", year: "2025", blurb: "A conversational assistant in Adobe Express that creates and edits designs from plain language, with deep image-editing abilities.", image: { file: "express-replace-prompt.jpg", w: 1201, h: 900, alt: "Express AI Assistant replacing an object from a prompt" } },
+  { title: "Generative Shape Fill", what: "Rough shape → detailed vector fill", role: "ML Engineer", year: "2025", blurb: "Draw a rough shape and Illustrator fills it with detailed vector art that follows its outline.", image: { file: "shape-fill-demo.jpg", w: 720, h: 540, alt: "Generative Shape Fill demo in Illustrator" } },
+  { title: "Project Remix A Lot", what: "Sketch → layout, any size", role: "ML Engineer · Inventor", year: "2024", blurb: "An Adobe MAX 2024 Sneak: generative AI in Illustrator that turns a rough sketch into an editable layout and remixes it to any size.", image: { file: "remix-poster.jpg", w: 1600, h: 900, alt: "Project Remix A Lot poster" } },
   { title: "Text to Vector Graphic", what: "Generated art, cleanly grouped vectors", role: "Computer Scientist II · ML Engineer", year: "2023–25", blurb: "Prompt-to-vector generation in Illustrator: a text prompt becomes editable vector scenes, subjects and icons, arranged in clean layers and groups." },
   { title: "Generative Recolor", what: "Illustrator's first Firefly feature", role: "Computer Scientist II", year: "2023", blurb: "Illustrator's first Firefly-powered generative feature: describe a palette or mood in words and recolour vector artwork to match." },
   { title: "Share for Review", what: "Feedback by link, no export", role: "Computer Scientist", year: "2021–23", blurb: "Browser-based review for Illustrator: share a link, collect pinned comments, and read and resolve them in Illustrator's Comments panel." },
   { title: "Recolor Artwork", what: "Palettes pulled from any image", role: "Member of Technical Staff II", year: "2020", blurb: "A reimagined Recolor dialog in Illustrator 25.0, with a Color Theme Picker that pulls palettes from art or photos on the canvas." },
-  { title: "Unlock Objects on Canvas", what: "One-click unlock on canvas", role: "Member of Technical Staff II", year: "2020", blurb: "Unlock a locked object where it sits: click the lock icon on the canvas instead of hunting for it in the Layers panel." },
-  { title: "Tune Station", co: "Samsung TV", what: "iF-awarded TV music player", role: "Lead UI Developer", year: "2019", blurb: "A music player for Samsung Smart TVs that turns an idle TV into a skeuomorphic music system. Winner of an iF Design Award." },
-  { title: "Auto Data Backup", co: "Samsung TV", what: "Phone photos backed up to TV", role: "UI Developer", year: "2018", blurb: "An India-only Samsung Smart TV feature that backs up a phone's photos and videos to a drive on the TV when the phone comes home." },
+  { title: "Unlock Objects on Canvas", what: "One-click unlock on canvas", role: "Member of Technical Staff II", year: "2020", blurb: "Unlock a locked object where it sits: click the lock icon on the canvas instead of hunting for it in the Layers panel.", image: { file: "unlock-objects.gif", w: 891, h: 576, alt: "Unlocking an object from the canvas lock icon" } },
+  { title: "Tune Station", co: "Samsung TV", what: "iF-awarded TV music player", role: "Lead UI Developer", year: "2019", blurb: "A music player for Samsung Smart TVs that turns an idle TV into a skeuomorphic music system. Winner of an iF Design Award.", image: { file: "tune-station.jpg", w: 1600, h: 960, alt: "Tune Station music player on a Samsung TV" } },
+  { title: "Auto Data Backup", co: "Samsung TV", what: "Phone photos backed up to TV", role: "UI Developer", year: "2018", blurb: "An India-only Samsung Smart TV feature that backs up a phone's photos and videos to a drive on the TV when the phone comes home.", image: { file: "home-cloud-cover.png", w: 720, h: 720, alt: "Auto Data Backup cover" } },
 ]
 
 export function WorkList() {
@@ -52,7 +53,7 @@ export function WorkList() {
               className="group/row grid w-full cursor-none grid-cols-8 items-baseline gap-x-ds-md py-ds-lg text-left text-foreground transition-colors duration-300 group-hover/list:text-muted-foreground hover:text-foreground" data-oid="14080e3c39" data-oid-shared="true" data-oid-instance-targetable="true"
             >
               <span className="col-span-1 font-mono text-mono" data-oid="7efcec5c6c" data-oid-shared="true" data-oid-instance-targetable="true">{String(index + 1).padStart(2, "0")}</span>
-              <span className="col-span-4 text-[length:min(3.6vw,4rem)] font-medium leading-none tracking-[-0.045em] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/row:translate-x-ds-sm" data-oid="5e1495e342" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="expression:94bee462b70d|expression:89476f162570">
+              <span className="col-span-4 text-[length:min(3.6vw,4rem)] font-medium leading-none tracking-[-0.045em] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/row:translate-x-ds-sm" data-oid="5e1495e342" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="expression:94bee462b70d|expression:e3cb34b3ed97">
                 {w.title}
                 {w.co ? <sup className="ml-ds-sm align-super font-mono text-mono tracking-normal text-muted-foreground" data-oid="adca0c5b8f" data-oid-shared="true">{w.co}</sup> : null}
               </span>
@@ -67,9 +68,16 @@ export function WorkList() {
             </button>
             <div className="grid grid-rows-[0fr] transition-[grid-template-rows] duration-500 ease-[cubic-bezier(0.76,0,0.24,1)] data-[open=true]:grid-rows-[1fr]" data-open={open === index} data-oid="fe571ecc12" data-oid-shared="true" data-oid-instance-targetable="true">
               <div className="overflow-hidden" data-oid="e627b15927" data-oid-shared="true" data-oid-instance-targetable="true">
-                <div className="grid grid-cols-8 gap-x-ds-md pb-ds-lg" data-oid="1969ecc9c4" data-oid-shared="true" data-oid-instance-targetable="true">
-                  <p className="col-span-4 col-start-2 max-w-[44rem] text-body leading-[1.55] text-foreground" data-oid="4ab772727a" data-oid-shared="true" data-oid-instance-targetable="true">{w.blurb}</p>
-                  <p className="col-span-2 col-start-7 self-end text-right font-mono text-mono text-muted-foreground" data-oid="b0876a87b1" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="expression:c3919224dc3a|text|expression:ce79bef832bd">{w.co ?? "Adobe"} · {w.year}</p>
+                <div className="grid grid-cols-8 gap-x-ds-md pb-ds-lg" data-oid="1969ecc9c4" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="element:div|expression:5b1430572898">
+                  <div className="col-span-3 col-start-2 flex flex-col justify-between gap-ds-lg" data-oid="b0876a87b1" data-oid-shared="true" data-oid-instance-targetable="true">
+                    <p className="max-w-[44rem] text-body leading-[1.55] text-foreground" data-oid="4ab772727a" data-oid-shared="true" data-oid-instance-targetable="true">{w.blurb}</p>
+                    <p className="font-mono text-mono text-muted-foreground" data-oid="145cf1200c" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="expression:c3919224dc3a|text|expression:ce79bef832bd">{w.co ?? "Adobe"} · {w.year}</p>
+                  </div>
+                  {w.image ? (
+                    <figure className="col-span-3 col-start-6 overflow-hidden bg-muted" style={{ aspectRatio: `${w.image.w} / ${w.image.h}` }} data-oid="634ee8af8c" data-oid-shared="true" data-oid-style-dynamic="aspectRatio">
+                      <img src={repoImg(w.image.file)} width={w.image.w} height={w.image.h} alt={w.image.alt} loading="lazy" className="h-full w-full object-cover" onError={(event) => { event.currentTarget.hidden = true }} data-oid="d08a8e7a88" data-oid-shared="true" />
+                    </figure>
+                  ) : null}
                 </div>
               </div>
             </div>
